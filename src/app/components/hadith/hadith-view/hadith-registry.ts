@@ -10,6 +10,7 @@ import { RYAD_BAB7_HADITHS } from './data/ryad-bab7-data';
 import { RYAD_BAB8_HADITHS } from './data/ryad-bab8-data';
 import { RYAD_BAB9_HADITHS } from './data/ryad-bab9-data';
 import { RYAD_BAB10_HADITHS } from './data/ryad-bab10-data';
+import { RYAD_BAB11_HADITHS } from './data/ryad-bab11-data';
 import { RYAD_BAB127_HADITHS } from './data/ryad-bab127-data'; 
 import { RYAD_BAB128_HADITHS } from './data/ryad-bab128-data';
 import { RYAD_BAB129_HADITHS } from './data/ryad-bab129-data';
@@ -111,6 +112,10 @@ export const HADITH_CATEGORIES: Record<string, { title: string; data: Record<str
   'ryad-bab-10': {
     title: ' رياض الصالحين - باب المبادرة إلى الخيرات ',
     data: RYAD_BAB10_HADITHS
+  },
+  'ryad-bab-11': {
+    title: '١١- باب المجاهدة',
+    data: RYAD_BAB11_HADITHS
   },
   'ryad-bab-127': {
     title:  'باب مايقوله عند النوم والاضجاع والقعود' ,
