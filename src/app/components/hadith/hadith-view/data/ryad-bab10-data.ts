@@ -1,22 +1,17 @@
 export const RYAD_BAB10_HADITHS: Record<string, any> = {
   '1': {
-    title: ' مقدمة باب المبادرة إلى الخيرات ', 
-    name: '', 
-    hintText: '',
+    title: ' مقدمة ', 
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' مقدمة ', 
     audioUrl: '',
     imageUrls: [ ''],
-explanation: `
-    <div class="explanation-content">
-      <ul class="vocabulary-list"> 
-      </ul>
-    </div>
-  `,
+explanation: ``,
     box1Title: 'مقدمة باب المبادرة إلى الخيرات  ', 
     box1Items: [
       '<b>  المبادرة لغةً: </b>من بدر إلى الشيء إذا أسرع إليه ، تبادر القوم أي تسارعوا.  ', 
       '<b>  قال الحسن البصري : </b> عجبت لأقوام أمروا بالزاد ونودي فيهم بالرحيل وجلس أولهم على آخرهم ويلعبون .',
       '<b>  يقول أبو بكر بن عياش : </b> و سقط من أحدكم درهم لظلّ يومه يقول : ذهب درهمي وهو يذهب عمره ولا تقول: ذهب عمري.',
-      '<b>  وقد كان لله أقوام يبادرون الأوقات وتحفظون الساعات ويلازمونها بالطاعات</b> ',
+      '<b>  وقد كان لله أقوام يبادرون الأوقات ويحفظون الساعات ويلازمونها بالطاعات</b> ',
     ],
     box2Title: ' ', 
     box2Items: [
@@ -40,9 +35,49 @@ explanation: `
      }] } 
   },
   '2': {
+    title: ' شرح آيات الباب ', 
+    name:  '  باب المبادرة إلى الخيرات ', 
+    hintText:   ' شرح آيات الباب ', 
+    audioUrl: '',
+    imageUrls: [ ''],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      </ul>
+    </div>
+  `,
+    box1Title: '  باب المبادرة إلى الخيرات ', 
+    box1Items: [
+    '<b class= "hadith-ayah"> ﴿ فَاسْتَبِقُوا الْخَيْرَاتِ  ﴾  </b> <br> سارعوا إلى فعل الخيرات ',
+    '<b class= "hadith-ayah"> ﴿  وَسَارِعُوا إِلَى مَغْفِرَةٍ مِنْ رَبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ ﴾  </b> <br> اسرعوا الى التوبة وفعل الخير لتنالوا المغفرة والجنة ',
+ 
+   
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: '',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '3': {
     title: ' الحديث الأول ', 
-    name: '', 
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث الأول ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith1-bab10.png'],
 explanation: `
@@ -84,10 +119,10 @@ explanation: `
     
      }] } 
   }, 
-  '3': {
+  '4': {
     title: ' الحديث الثاني ', 
-    name: '',  
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث الثاني ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith2-bab10.png'],
 explanation: `
@@ -96,13 +131,13 @@ explanation: `
       <li><b>حجر : </b><span> جمع حجرة اسم للمنزل  </span></li>
       <li><b> فزع: </b><span> خاف  </span></li>
       <li><b> يحبسني: </b><span> يشغلني التفكير فيه عن الإقبال إلى الله  </span></li>
-      <li><b>تبر : </b><span> الذهب والفضة  </span></li>
+      <li><b>تِبر : </b><span> الذهب والفضة  </span></li>
       </ul>
     </div>
   `,
     box1Title: 'نبذة عن الراوي ', 
     box1Items: [
-    '<b  class="nawawi-slut">  . أبو سروعة قيل هو عقبه وقالوا هو أخوه .. أن أبو سروعة أخو عقبة من أمه  </b>',
+    '<b  class="nawawi-slut">  . أبو سروعة قيل هو عقبة وقالوا هو أخوه .. أن أبو سروعة أخو عقبة من أمه  </b>',
     '<b> مات في خلافة ابن الزبير  </b>',
 
     ],
@@ -133,10 +168,10 @@ explanation: `
     
      }] } 
   }, 
-  '4': {
+  '5': {
     title: ' الحديث الثالث ', 
-    name: '',  
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث الثالث ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith3-bab10.png'],
 explanation: `
@@ -170,10 +205,10 @@ explanation: `
     
      }] } 
   },
-  '5': {
+  '6': {
     title: ' الحديث الرابع ', 
-    name: '', 
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث الرابع ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith4-bab10.png'],
 explanation: `
@@ -193,7 +228,7 @@ explanation: `
     box1Items: [
       '<b> الترغيب في المبادرة بالصدقة قبل هجوم المنية وفوات الأمنية والتحذير من التسويف لأنه من أعمال الشيطان. </b>',
       '<b>   صدقة الصحة أفضل من صدقة المرض.</b>',
-      '<b>  الشح غالب في حال الصحة فإذا شحّ فيها وتصدق كان أصدق في نيته وأعظم الأجره.</b>',
+      '<b>  الشح غالب في حال الصحة فإذا شحّ فيها وتصدق كان أصدق في نيته وأعظم الأجر.</b>',
       '<b>  المرض يقصير يد المالك عن بعض ملكه. </b>',
     ],
     box2Title: '',
@@ -217,10 +252,10 @@ explanation: `
     
      }] } 
   }, 
-  '6': {
+  '7': {
     title: ' الحديث الخامس ', 
-    name: '', 
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث الخامس ',
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith5-bab10.png'],
 explanation: `
@@ -261,10 +296,10 @@ explanation: `
     
      }] } 
   },
-  '7': {
+  '8': {
     title: ' الحديث السادس ', 
-    name: '', 
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث السادس ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith6-bab10.png'],
 explanation: `
@@ -296,10 +331,10 @@ explanation: `
     
      }] } 
   },
-  '8': {
+  '9': {
     title: ' الحديث السابع ', 
-    name: '', 
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText: ' الحديث السابع ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith7-bab10.png'],
 explanation: `
@@ -346,10 +381,10 @@ explanation: `
     
      }] } 
   },
-  '9': {
+  '10': {
     title: ' الحديث الثامن ', 
-    name: '', 
-    hintText: '',
+    name: '  باب المبادرة إلى الخيرات ', 
+    hintText:  ' الحديث الثامن ', 
     audioUrl: 'audio/ryad-bab-10/hadith-.m4a',
     imageUrls: [ '/images/ryad/bab10/hadith8-bab10.png'],
 explanation: `

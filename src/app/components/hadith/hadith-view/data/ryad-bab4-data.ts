@@ -1,37 +1,5 @@
 export const RYAD_BAB4_HADITHS: Record<string, any> = {
-   '1': {
-    title: ' شرح آيات باب الصدق ', 
-    name: 'باب الصدق',
-    hintText: 'شرح آيات باب الصدق',
-    audioUrl: '',
-    imageUrls: [ ''],
-explanation: ` `,
-    box1Title: ' شرح الآيات  ', 
-    box1Items: [
-   '<b class= "hadith-ayah">  ﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ﴾  </b> <br> خافوا الله وكونوا صادقين في أقوالكم وأفعالكم ',
-   '<b class= "hadith-ayah"> ﴿ وَالصَّادِقِينَ وَالصَّادِقَاتِ﴾  </b> <br> الرجال والنساء الذين يقولون الصدق ويفعلون الخير ',
-   '<b class= "hadith-ayah">   ﴿ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْراً لَهُمْ﴾</b> <br> لو أخلصوا الله وصدقوا في إيمانهم لكان ذلك أفضل لهم '
-    ],
-    box2Title: '', 
-    box2Items: [],
-    box3Title: '',
-    box3Items: [],
-    box4Title: '',
-    box4Items: [],
-    metaDescription:'',
-    metaKeywords:'',
-    quizQuestions: { 
-    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
-    questions: [ // مصفوفة الأسئلة داخل خاصية questions
-    {
-      id: 1,
-      text: '',
-      options: [''],
-      correctAnswer: '  ',
-    
-     }] } 
-  },
- '2': {
+ '1': {
     title: 'باب الصدق', 
     name: 'باب الصدق', 
     hintText: 'المقدمة',
@@ -64,6 +32,38 @@ explanation: `
     box3Title: '',
     box3Items: [
     ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  }, 
+  '2': {
+    title: ' شرح آيات باب الصدق ', 
+    name: 'باب الصدق',
+    hintText: 'شرح آيات باب الصدق',
+    audioUrl: '',
+    imageUrls: [ ''],
+explanation: ` `,
+    box1Title: ' شرح الآيات  ', 
+    box1Items: [
+   '<b class= "hadith-ayah">  ﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ﴾  </b> <br> خافوا الله وكونوا صادقين في أقوالكم وأفعالكم ',
+   '<b class= "hadith-ayah"> ﴿ وَالصَّادِقِينَ وَالصَّادِقَاتِ﴾  </b> <br> الرجال والنساء الذين يقولون الصدق ويفعلون الخير ',
+   '<b class= "hadith-ayah">   ﴿ فَلَوْ صَدَقُوا اللَّهَ لَكَانَ خَيْراً لَهُمْ﴾</b> <br> لو أخلصوا الله وصدقوا في إيمانهم لكان ذلك أفضل لهم '
+    ],
+    box2Title: '', 
+    box2Items: [],
+    box3Title: '',
+    box3Items: [],
     box4Title: '',
     box4Items: [],
     metaDescription:'',

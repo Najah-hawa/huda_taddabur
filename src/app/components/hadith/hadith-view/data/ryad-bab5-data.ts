@@ -1,41 +1,7 @@
 export const RYAD_BAB5_HADITHS: Record<string, any> = {
- '1': {
-    title: ' شرح آيات باب المراقبة ', 
-    name: 'باب المراقبة',
-    hintText: 'شرح آيات المراقبة',
-    audioUrl: '',
-    imageUrls: [ ''],
-explanation: ` `,
-    box1Title: ' شرح آيات باب المراقبة ', 
-    box1Items: [
-   '<b class= "hadith-ayah"> ﴿ لَّذِي يَرَاكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي السَّاجِدِينَ﴾  </b> <br> الله يراك وأنت تصلي وتعبده ',
-   '<b class= "hadith-ayah">  ﴿وَهُوَ مَعَكُمْ أَيْنَ مَا كُنْتُمْ﴾ </b> <br>  الله يعلم أحوالكم أين ما كنتم',
-   '<b class= "hadith-ayah">﴿ إِنَّ اللَّهَ لا يَخْفَى عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلا فِي السَّمَاءِ﴾   </b> <br> لا يوجد شيء يخفى على الله ',
-   '<b class= "hadith-ayah">  ﴿إِنَّ رَبَّكَ لَبِالْمِرْصَادِ﴾ </b> <br> الله يراقب أعمال العباد وسيحاسبهم عليها ',
-   '<b class= "hadith-ayah">  ﴿يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ﴾ </b> <br> الله يعلم النظرات الخائنة وكل ما نخفيه في قلوبنا ',
-    ],
-    box2Title: '', 
-    box2Items: [],
-    box3Title: '',
-    box3Items: [],
-    box4Title: '',
-    box4Items: [],
-    metaDescription:'',
-    metaKeywords:'',
-    quizQuestions: { 
-    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
-    questions: [ // مصفوفة الأسئلة داخل خاصية questions
-    {
-      id: 1,
-      text: '',
-      options: [''],
-      correctAnswer: '  ',
-    
-     }] } 
-  },
- '2': {
+  '1': {
     title: 'باب المراقبة', 
-    name: 'باب المراقبة', 
+    name: 'باب المراقبة ', 
     hintText: 'المقدمة',
     audioUrl: '',
     imageUrls: [ ''],
@@ -62,6 +28,40 @@ explanation: `
     box3Title: '',
     box3Items: [
     ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '2': {
+    title: ' شرح آيات باب المراقبة ', 
+    name: 'باب المراقبة',
+    hintText: 'شرح آيات المراقبة',
+    audioUrl: '',
+    imageUrls: [ ''],
+explanation: ` `,
+    box1Title: ' شرح آيات باب المراقبة ', 
+    box1Items: [
+   '<b class= "hadith-ayah"> ﴿ لَّذِي يَرَاكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي السَّاجِدِينَ﴾  </b> <br> الله يراك وأنت تصلي وتعبده ',
+   '<b class= "hadith-ayah">  ﴿وَهُوَ مَعَكُمْ أَيْنَ مَا كُنْتُمْ﴾ </b> <br>  الله يعلم أحوالكم أين ما كنتم',
+   '<b class= "hadith-ayah">﴿ إِنَّ اللَّهَ لا يَخْفَى عَلَيْهِ شَيْءٌ فِي الْأَرْضِ وَلا فِي السَّمَاءِ﴾   </b> <br> لا يوجد شيء يخفى على الله ',
+   '<b class= "hadith-ayah">  ﴿إِنَّ رَبَّكَ لَبِالْمِرْصَادِ﴾ </b> <br> الله يراقب أعمال العباد وسيحاسبهم عليها ',
+   '<b class= "hadith-ayah">  ﴿يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ﴾ </b> <br> الله يعلم النظرات الخائنة وكل ما نخفيه في قلوبنا ',
+    ],
+    box2Title: '', 
+    box2Items: [],
+    box3Title: '',
+    box3Items: [],
     box4Title: '',
     box4Items: [],
     metaDescription:'',
