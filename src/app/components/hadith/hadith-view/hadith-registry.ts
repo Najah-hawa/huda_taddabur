@@ -11,6 +11,8 @@ import { RYAD_BAB8_HADITHS } from './data/ryad-bab8-data';
 import { RYAD_BAB9_HADITHS } from './data/ryad-bab9-data';
 import { RYAD_BAB10_HADITHS } from './data/ryad-bab10-data';
 import { RYAD_BAB11_HADITHS } from './data/ryad-bab11-data';
+import { RYAD_BAB12_HADITHS } from './data/ryad-bab12-data';
+import { RYAD_BAB13_HADITHS } from './data/ryad-bab13-data';
 import { RYAD_BAB127_HADITHS } from './data/ryad-bab127-data'; 
 import { RYAD_BAB128_HADITHS } from './data/ryad-bab128-data';
 import { RYAD_BAB129_HADITHS } from './data/ryad-bab129-data';
@@ -116,6 +118,14 @@ export const HADITH_CATEGORIES: Record<string, { title: string; data: Record<str
   'ryad-bab-11': {
     title: '١١- باب المجاهدة',
     data: RYAD_BAB11_HADITHS
+  },
+  'ryad-bab-12': {
+    title: '١٢ - باب الحث على الازدياد من الخير في أواخر العمر',
+    data: RYAD_BAB12_HADITHS
+  },
+  'ryad-bab-13': {
+    title: '١٣ - باب في بيان كثرة طرق الخير',
+    data: RYAD_BAB13_HADITHS
   },
   'ryad-bab-127': {
     title:  'باب مايقوله عند النوم والاضجاع والقعود' ,
