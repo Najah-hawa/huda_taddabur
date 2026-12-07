@@ -5,14 +5,14 @@ export const RYAD_BAB3_HADITHS: Record<string, any> = {
     hintText: 'مقدمة',
     audioUrl: '',
     imageUrls: [ ''],
-explanation: `
+    explanation: `
     <div class="explanation-content">
       <ul class="vocabulary-list"> 
         <li><b> </b><span> </span></li>
    
       </ul>
     </div>
-  `,
+    `,
     box1Title: ' باب الصبر ',
     box1Items: [
 '<b> لغةً :</b>  الحبس والكف.',
