@@ -270,4 +270,457 @@ explanation: `
     
      }] } 
   },
+  '7': {
+    title: 'الحديث السادس', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث السادس', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith6-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> المتاع: </b><span> كل ما يُنتفع به من عروض الدنيا قليلها أو كثيرها. </span></li>
+      <li><b> تعدل: </b><span>تفصل بينهما وتحكم بالعدل. </span></li>
+      <li><b> الكلمة الطيبة: </b><span>ما تسرّ السامع وتؤلّف القلوب. </span></li>
+      <li><b> زحزح: </b><span> نحّاها وباعدها.</span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  فضل الصلح وأجاز الكذب فيه مبالغة في وقوع الألفة بين المسلمين.  </b> ', 
+      '<b>  الحض على حضور الجماعة ولزوم المسجد.  </b> ', 
+      '<b>   الحث على معاملة الناس بمكارم الأخلاق ومحاسن الأفعال. </b> ', 
+      '<b>  إن هذه الأعمال لها من الأجر والثواب ما يساوي أجر الصدقة لمن عجز عنها.  </b> ', 
+      '<b>  ليس المقصود فقط أنواع الصدقات المذكورة في الحديث بل كل ما ينفع النفس.  </b> ', 
+      '<b>  الصدقة في حق القادر عليها أفضل من الأعمال القاصرة.    </b> ', 
+
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '8': {
+    title: 'الحديث السابع', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث السابع', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith7-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> غدا: </b><span> السير أول النهار. </span></li>
+      <li><b> راح: </b><span> السير آخر النهار.</span></li>
+      <li><b> القوت: </b><span>ما يُؤكل لحفظ النفس من الهلاك. </span></li>
+      <li><b> الرزق: </b><span>ما يُنتفع به. </span></li>
+      <li><b> النُّزُل: </b><span>القوت والرزق وما يُهيّأ للضيف. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  المساجد بيوت الله فمن قصد بيته فلا بد أن يكرمه ويوسع له رزقه.  </b> ', 
+      '<b>  فضل الذهاب إلى المسجد والمواظبة على ذلك.  </b> ', 
+      '<b>   الحث على محافظة صلاة الجماعة. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  }, 
+  '9': {
+    title: 'الحديث الثامن', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText:  'الحديث الثامن', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith8-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> فرسن: </b><span> عظم قليل اللحم. </span></li>
+      <li><b> الدابة: </b><span> المراد ذوات القوائم الأربعة كالحمار والبغال. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  اهتمام النبي بالنساء وتخصيص لهن وقت لنصحهن ومخاطبتهن.  </b> ', 
+      '<b>  عدم تحقير الهدية مهما قلت قيمتها.  </b> ', 
+      '<b>  التهادي ينمي المحبة والمودة بين المسلمين (تهادوا تحابوا).  </b> ', 
+      '<b>   الحض على التهادي ولو باليسير لأن الكثير قد لا يتيسر كل وقت.  </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '10': {
+    title: 'الحديث التاسع', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText:  'الحديث التاسع', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith9-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> البضع: </b><span>  من 3 ← 9.</span></li>
+      <li><b> قول لا إله إلا الله: </b><span> مع اعتقاد مضمونها.</span></li>
+      <li><b> الحياء: </b><span> الحشمة (صفة تقوم في النفس تكفها عن فعل ما يُعاب ويُذم عليه لدى العقلاء).</span></li>
+      <li><b> الشعبة: </b><span>القطعة والغصن من الشجرة. </span></li>
+
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   إن للإيمان مراتب تتفاوت تبعاً لأهمية العمل الذي تثمر. </b> ', 
+      '<b>  الإيمان والعمل متلازمان لا ينفك أحدهما عن الآخر ولا يغني أحدهما عن الآخر.  </b> ', 
+      '<b>  فضيلة الحياء والحث على التخلق به.  </b> ', 
+      '<b>  حياء المسلم دليل على صدق إيمانه.  </b> ', 
+
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '11': {
+    title: 'الحديث العاشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث العاشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith10-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> الموق: </b><span>  الخف. </span></li>
+      <li><b> يطيف: </b><span>يدور. </span></li>
+      <li><b> ركية: </b><span>البئر. </span></li>
+      <li><b> يلهث: </b><span> يخرج لسانه من التعب أو العطش.</span></li>
+      <li><b> الثرى: </b><span>التراب الندي. </span></li>
+      <li><b> بغي: </b><span>المرأة الزانية أو الفاجرة. </span></li>
+      <li><b> فشكر الله له: </b><span>قبل عمله. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   سقي الماء من أعظم القربات إلى الله. </b> ', 
+      '<b>  جواز إتلاف بعض الأمتعة إذا ترتب عليها الثواب الأخروي.  </b> ', 
+      '<b>  الإخلاص هو الموجب لكثرة الأجر، فالرجل كان في البرية لم يكن أحد يراه حال سقيه فكان مخلصاً في العمل.  </b> ',
+      '<b>  إكمال الأجر يكون بإكمال العمل.  </b> ', 
+      '<b>  فضل الخير المتعدي والحث على الإحسان إلى الناس من أفضل القرب.  </b> ', 
+      '<b>  عموم رحمة الله حتى شملت الحيوان لأنه من مخلوقاته.  </b> ',  
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '12': {
+    title: 'الحديث الحادي عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الحادي عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith11-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> يتقلب: </b><span>  يتحول من مكان لآخر يتنعم بملاذها. </span></li>
+      <li><b> في شجرة: </b><span> بسبب شجرة.</span></li>
+      <li><b> ظهر الطريق: </b><span> عن طريق.</span></li>
+      <li><b> لأنحّينّ: </b><span> لأزيلنّ. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   من أسماء الله تعالى الشكور وهو الذي يزكو عنده القليل من أعمال العباد فيضاعف لهم الجزاء. </b> ', 
+      '<b>   فضيلة إماطة الأذى عن الطريق. </b> ', 
+      '<b>  طرح الشوك في الطريق والحجارة والمياه المفسدة وكل ما يؤذي الآخرين له عقوبة في الدنيا والآخرة.  </b> ', 
+      '<b>   التنبيه على فضيلة كل ما نفع المسلمين وأزال عنهم الضرر. </b> ', 
+      '<b>  حرص الإسلام على المرافق العامة ونظافتها والعناية بها.  </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '13': {
+    title: 'الحديث الثاني عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الثاني عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith12-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> أحسن الوضوء: </b><span>أتى به تاماً بأركانه وسننه وآدابه.  </span></li>
+      <li><b> أتى الجمعة: </b><span> أتى المسجد ليصلي الجمعة.</span></li>
+      <li><b> لغا: </b><span>من اللغو وهو الكلام الباطل الذي لا فائدة منه. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  الحث على إتمام الوضوء وتحسينه.  </b> ', 
+      '<b>  صلاة الجمعة تكفر ذنوب عشرة أيام. </b> ', 
+      '<b>   وجوب الإنصات لخطبة الجمعة وعدم الانشغال عنها بشيء من الكلام أو غيره والإقبال بالقلب أو الجوارح. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '14': {
+    title: 'الحديث الثالث عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText:  'الحديث الثالث عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith13-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> بطشتها: </b><span>كناية عن الشدة.  </span></li>
+      <li><b> خرج: </b><span>كناية عن الغفران. </span></li>
+      <li><b> خطيئة: </b><span> ذنب صغير متعلق بحق الله.</span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  تترك الخطيئة أثراً أو اسوداداً في جسد فاعلها.  </b> ', 
+      '<b>  العين طليعة القلب ورائدة له.  </b> ', 
+      '<b>  الخطايا المحكوم بمغفرتها الصغائر دون الكبائر.  </b> ', 
+      '<b>  فضل الوضوء وكونه سبباً لمغفرة الذنوب والطهارة منها.  </b> ', 
+    ],
+    box2Title: 'إضاءة:', 
+    box2Items: [
+      '<b class="nawawi-slut">قال رسول الله: «الحجر الأسود ياقوتة بيضاء من الجنة وكان أشد بياضاً من الثلج، إنما سودته خطايا المشركين». <br> وقال أيضاً: «إن العبد إذا أذنب نُكتت نكتة في قلبه، فإن تاب ونزع واستغفر صُقل قلبه، وإن عاد زادت حتى تعلو قلبه». </b>'
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '15': {
+    title: 'الحديث الرابع عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الرابع عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith14-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b>مكفرات : </b><span>ماحيات.  </span></li>
+      <li><b> الكبائر: </b><span>الذنوب التي ورد الوعيد بالعقاب الشديد على من فعلها كالزنا وشرب الخمر. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  غفران الذنوب الصغائر إذا ما لم تُؤتَ كبيرة، فالكبيرة لا يُكفّرها إلا التوبة أو رحمة الله.  </b> ', 
+      '<b>  من فضل الله ورحمته بعباده أن جعل لهم مواسم خير للتزود من الطاعات ومحو الخطايا.  </b> ', 
+      '<b>  المسلم العاقل لا يدع فرصة تفوته من غير أن يحصل على الفائدة الموجودة.  </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+   '16': {
+    title: 'الحديث الخامس عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الخامس عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith15-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> يمحو: </b><span> يغفر. </span></li>
+      <li><b> الدرجات: </b><span>  المنازل في الجنة.</span></li>
+      <li><b> إسباغ الوضوء: </b><span>إتمامه وإكماله. </span></li>
+      <li><b> المكاره: </b><span>ما تكرهه النفس وتشق عليها. </span></li>
+      <li><b>انتظار الصلاة : </b><span> تعلق القلب والفكر بها ولو كان في بيته وشغله.</span></li>
+      <li><b> الرباط: </b><span> الجهاد وملازمة ثغور العدو وحراستها.</span></li>
+      <li><b> الخطا: </b><span> المشي.</span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  طرح العالم العلم على المتعلم وبتداءه بالفائدة وعرضها عليه.  </b> ', 
+      '<b>  الحث على إسباغ الوضوء على المكاره.  </b> ', 
+      '<b>  الحث على حضور جماعة المصلين في المسجد ولزوم الجماعة.  </b> ', 
+      '<b>  الحث على انتظار الصلوات.  </b> ', 
+      '<b>  بعد الدار عن المسجد أفضل (بني سلمة دياركم تكتب آثاركم).  </b> ', 
+      '<b>  يستطيع المرء المسلم أن ينال فضيلة الجهاد وثوابه وأجره.  </b> ', 
+      '<b>   المواظبة والمداومة على أعمال الخير. </b> ', 
+
+
+    ],
+    box2Title: 'إضاءة', 
+    box2Items: [
+       '<b class=nawawi-slut">  قال ابن بطال: من أراد أن تُحط ذنوبه عنه من غير تعب فليغتنم ملازمة مصلاه بعد الصلاة ليستكثر من دعاء الملائكة واستغفارهم له، فهو مرجو الإجابة.  </b> ', 
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
 }
