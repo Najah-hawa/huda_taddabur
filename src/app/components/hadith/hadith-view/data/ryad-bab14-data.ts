@@ -180,7 +180,52 @@ explanation: `
       correctAnswer: '  ',
     
      }] } 
-  },/*
+  },
+   '5': {
+    title: ' الحديث الرابع ', 
+    name:'باب الاقتصاد في العبادة ', 
+    hintText: ' الحديث الرابع ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab14/hadith4-bab14.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> سددوا: </b><span>  التزموا السداد (التوسط في غير إفراط).  </span></li>
+      <li><b> قاربوا: </b><span> إذا لم يستطيعوا العمل بالأكمل فإعملوا مايقرب منه.   </span></li>
+      <li><b> توسطوا: </b><span> في الامر من غير إفراط ولا تفريط.  </span></li>
+      <li><b> يشاد الدين: </b><span> يكلف نفسه من العبادة مافوق طاقته. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   ع العامل لايجهد نفسه بحيث يعجز وينقطع... بل عليه أن يتدرج بالعمل ليدوم ع عمله.  </b> ', 
+      '<b>  الترغيب في إختيار أوقات نشطة للعبادة.   </b> ', 
+      '<b>   القصد في العبادة يوصل إلى مرضاة الله ودوام العبودية له. </b> ', 
+
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  /*
    '5': {
     title: ' الحديث الرابع ', 
     name:'باب الاقتصاد في العبادة ', 
