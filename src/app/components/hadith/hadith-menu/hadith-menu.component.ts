@@ -250,13 +250,25 @@ hadithNamesList: string[] = [];
     'الحديث الثالث عشر',
     'الحديث الرابع عشر',
     'الحديث الخامس عشر',
-    /*
     'الحديث السادس عشر',
     'الحديث السابع عشر',
     'الحديث الثامن عشر',
     'الحديث التاسع عشر',
     'الحديث العشرون',
-    */
+    'الحديث الحادي العشرون',
+    'الحديث الثاني العشرون',
+    'الحديث الثالث العشرون',
+    'الحديث الرابع العشرون',
+    'الحديث الخامس العشرون',
+    
+  ];
+  ryadBab14List: string[] = [
+    'شرح آيات الباب ومقدمة',
+    'الحديث الأول',
+    'الحديث الثاني',
+    'الحديث الثالث',
+
+  
   ];
   ryadBab127List: string[] = [
    'مقدمة كتاب آداب النوم',
@@ -665,11 +677,15 @@ constructor(private router: Router,
         break;
         case 'ryad-bab-12':
         this.titleHeader = '١٢ - باب الحث على الازدياد من الخير في أواخر العمر';
-        this.hadithNamesList = this.ryadBab11List;
+        this.hadithNamesList = this.ryadBab12List;
         break;
         case 'ryad-bab-13':
         this.titleHeader = '١٣ - باب في بيان كثرة طرق الخير';
-        this.hadithNamesList = this.ryadBab11List;
+        this.hadithNamesList = this.ryadBab13List;
+        break;
+        case 'ryad-bab-14':
+        this.titleHeader =' ١٤ - باب الاقتصاد في العبادة ', 
+        this.hadithNamesList = this.ryadBab14List;
         break;
         case 'ryad-bab-127':
         this.titleHeader = 'باب مايقوله عند النوم والاضجاع والقعود';

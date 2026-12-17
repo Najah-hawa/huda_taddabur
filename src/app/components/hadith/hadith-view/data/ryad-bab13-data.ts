@@ -723,4 +723,438 @@ explanation: `
     
      }] } 
   },
+  '17': {
+    title: 'الحديث السادس عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث السادس عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith16-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> البردين: </b><span> الصبح والعصر. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  تسمية الشيء باسم صفة بارزة فيه.  </b> ', 
+      '<b> التأكيد على الاهتمام بهاتين الفريضتين والحرص عليهما.  </b> ', 
+      '<b>   من مقاصد المؤمن دخول الجنة. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '18': {
+    title: 'الحديث السابع عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث السابع عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith17-bab13.png'],
+explanation: ``,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  كرم الله عز وجل ورحمته بعباده.  </b> ', 
+      '<b>  يُكتب للمريض أجره كامل إذا عُجز عن الإتيان بالعمل في هيئته الكاملة.  </b> ', 
+      '<b>  المرض أو السفر يسمح بإسقاط النوافل دون الفرائض.  </b> ', 
+      '<b>  استحباب المداومة على العمل الصالح والطاعة في حال الصحة.  </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '19': {
+    title: 'الحديث الثامن عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الثامن عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith18-bab13.png'],
+explanation: ``,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   اسم الصدقة يقع على كل نوع من المعروف تقوم به. </b> ', 
+      '<b>   المعروف يتضمن جميع أنواع وأعمال الخير من الطاعات وترك الموبقات. </b> ', 
+      '<b>   كل ما يفعله المؤمنين من أعمال البر والخير له ثواب كأجر ثواب الصدقة وأجرها. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '20': {
+    title: 'الحديث التاسع عشر', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث التاسع عشر', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith19-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> يغرس: </b><span>الغرس للذي لا شجر، والزرع لغيرها من النبات.  </span></li>
+      <li><b> دابة: </b><span>  كل ما يمشي على الأرض. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  فضل الغرس والزرع والاجتهاد في عمارة الأرض واجرها مستمر.  </b> ', 
+      '<b>  السعي في تحصيل النفع للغير وتيسير أمورهم وقضاء حوائجهم.  </b> ', 
+      '<b>  من رحمة وكرم الله أن يثيب المؤمن على ما بعد الحياة كما يثيبه عليه في الحياة. <br> وهي في ستة أمور: صدقه جاريه وعلم ينتفع به وولد صالح يدعو له وغرس وزرع ورباط   </b> ', 
+      '<b>  الإنسان يُثاب على ما سرق من ماله أو أُتلفته دابة أو طائر.  </b> ', 
+      '<b>  التحريض على تعليم السنة ليعلم المرء ماله من خير فيرغب فيه.  </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '21': {
+    title: 'الحديث العشرون ', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث العشرون', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith20-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> خطوة: </b><span> بُعد ما بين القدمين في المشي. </span></li>
+      <li><b> آثاركم: </b><span> خطاكم الى المسجد لحضور الجمعة.  </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b> استحباب السكنى قرب المسجد الا لمن حصل بالبعد منفعة اخرى او اراد تكثير الاجر بكثرة المشي .   </b> ', 
+      '<b>  استحباب قصد المسجد البعيد ولو كان بجانبه مسجد قريب.  </b> ', 
+      '<b>  الحث على صلاة الجماعة في المسجد ولو كان يسكن بعيد.  </b> ', 
+      '<b>   اعمال البر اذا كانت خالصة الله كتبت آثارها حسنات. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '22': {
+    title: 'الحديث الحادي والعشرون ', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الحادي والعشرون ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith21-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> ​لا تخطئه صلاة: </b><span> لا تفوته صلاة في المسجد. </span></li>
+      <li><b> ​الظلماء: </b><span> الليلة شديدة الظلمة. </span></li>
+      <li><b> ​احتسبت: </b><span> طلبت فيه وجه الله وثوابه. </span></li>
+      <li><b>​الاحتساب : </b><span> طلب الأجر. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' نبذة عن الراوي', 
+    box1Items: [
+      '<b class="nawawi-slut"> أُبيّ بن كعب (أبو المنذر)  </b> ', 
+      '<b>  خزرجي أنصاري.  </b> ',
+      '<b>  سيد القراء.  </b> ',
+      '<b> شهد العقبة الثانية، شهد بدراً وكل المشاهد.   </b> ',
+      '<b>   وقال عنه النبي: «ليهنك العلم أبا المنذر»، وقال له: «إن الله أمرني أن أقرأ عليك»، وكان عمر يسميه سيد المسلمين. </b> ',
+      '<b>  أول من كتب للنبي.  </b> ',
+      '<b>  كان عمر يسأله عن النوازل ويتحاكم إليه في المعضلات.  </b> ',
+      '<b>  تُوفي في زمن عمر وقيل زمن عثمان.  </b> ',    
+    ],
+    box2Title:  ' فوائد الحديث', 
+    box2Items: [
+      '<b>   حرص الصحابة في حضور الجماعة وخاصة في المسجد النبوي. </b> ', 
+      '<b>   ثبوت الثواب في الخطا في الرجوع من الصلاة كما يثبت في الذهاب. </b> ', 
+      '<b>  الدلالة على فضل المسجد البعيد لأجل كثرة الخطا.  </b> ', 
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '23': {
+    title: 'الحديث الثاني والعشرون ', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الثاني والعشرون ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith22-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> منيحة العنز: </b><span> تمنحه شاة أو ناقة ينتفع بلبنها ووبرها زماناً ثم يردها أو يعطيه مالاً هبة له دون مقابل. </span></li>
+      <li><b> ​خصلة: </b><span> نوع من البر (بمعنى الصفة). </span></li>
+      <li><b> ​موعودها: </b><span>ما وعد الله به من الثواب لعباده.  </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' نبذة عن الراوي', 
+    box1Items: [
+      '<b class="nawawi-slut"> أبي محمد عبد الله بن عمرو بن العاص </b> ', 
+      '<b>  أمه ريطة بنت منبه بن الحجاج السهمية. </b> ', 
+      '<b>   أبوه أكبر منه بـ ١٢ سنة. </b> ', 
+      '<b>   أسلم قبل أبيه. </b> ', 
+      '<b>  كان فاضلاً حافظاً عالماً.  </b> ', 
+      '<b>  استأذن النبي في أن يكتب حديثه فأذن له.  </b> ', 
+      '<b>  قال يا رسول الله أكتب كل ما أسمع منك في الرضا والغضب؟ قال: «نعم فإني لا أقول إلا حقاً».  </b> ', 
+      '<b>   نهاه عن النبي عن متابعة (مواصلة) الصيام وأمره في النهاية صيام يوم وإفطار يوم ثم قال: «ليتني قبلت رخصة رسول الله». </b> ', 
+      '<b>   رأى في المنام في إحدى يديه عسل وفي الآخر سمنة فذكره للنبي فقال: «تقرأ الكتابين التوراة والإنجيل» وكان يقرؤهما. </b> ', 
+      '<b>   مات في زمن يزيد بن معاوية. </b> ',  
+    ],
+    box2Title: ' فوائد الحديث', 
+    box2Items: [
+     '<b>  فضل الله ورحمته بتكثير أعمال الخير وتنويعها مهما قلّ منها أو صغر.  </b> ', 
+     '<b>  لا بد لهذه الأعمال من إخلاص النية لله.  </b> ', 
+     '<b>  حض النبي على أبواب البر والخير لا تُحصى، وعلى المؤمن ألا يحتقر أي عمل خير مهما كان بسيط.  </b> ', 
+
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '24': {
+    title: 'الحديث الثالث والعشرون ', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الثالث والعشرون ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith23-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> اتقوا النار: </b><span> اجعلوا بينكم وبينها حاجز يمنعكم من دخولها. </span></li>
+      <li><b> بشق: </b><span>  نصف.</span></li>
+      <li><b> ترجمان: </b><span> هو الذي يترجم الكلام. </span></li>
+      
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   الحث على الصدقة بما قلّ أو ما جلّ، ويجب أن يكون بطيب قلب وبشاشة وجه وأن يكون من الحلال الصرف. </b> ', 
+      '<b>   في الصدقة فوائد ومنافع لا يُحصيها إلا الله وهي تقي مصارع السوء. </b> ', 
+      '<b>   النهي عن احتقار القليل من الصدقة فإن القليل يكون سبب للنجاة من النار. </b> ', 
+      '<b>  الكلمة الطيبة سبب للنجاة من النار.  </b> ', 
+      '<b>  قرب النار من أهل الموقف.  </b> ', 
+      '<b>   أن الله يكلم عباده المؤمنين في الدار الآخرة بغير واسطة. </b> ', 
+    ],
+    box2Title: 'إضاءة', 
+    box2Items: [
+      '<b class="nawawi-slut"> البر شيء هيّن: وجه طليق، كلام ليّن.  </b> ', 
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '25': {
+    title: 'الحديث الرابع والعشرون ', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الرابع والعشرون ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith24-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> ​الأكلة: </b><span> هي المرة الواحدة من الأكل كالغداء والعشاء وقيل اللقمة. </span></li>
+      <li><b> ​يرضى: </b><span> يقبل منه ويثيبه. </span></li>
+      <li><b> ​الغدوة: </b><span> اسم لما يُؤكل أول النهار. </span></li>
+      <li><b> ​العشوة: </b><span> اسم لما يُؤكل آخر النهار. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  استحباب حمد الله بعد الأكل والشرب للاعتراف بالنعم وضمان دوامها، فمن أكل ولم يشكر ويحمد الله أصبح كالبهائم وربما عُوقب بزوال النعم.  </b> ', 
+      '<b>  التنويه بمقام الشكر وهو أكبر أنواع الجزاء على الحمد.  </b> ', 
+      '<b>  المباحات إذا اقترنت بالنية الصالحة كانت لصاحبها طاعات ينال لذتها في الدنيا وثوابها في الآخرة.  </b> ', 
+
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '26': {
+    title: 'الحديث الخامس والعشرون ', 
+    name:' باب في بيان كثرة طرق الخير',
+    hintText: 'الحديث الخامس والعشرون ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab13/hadith25-bab13.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> يعمل بيده: </b><span> يأخذ عليها أجراً أو يحصل منه ثمرة. </span></li>
+      <li><b>​الملهوف : </b><span> المتحسّر والمضطر. </span></li>
+      <li><b>إن لم يفعل : </b><span> معذور غير قادر عليه. </span></li>
+      <li><b> ​يمسك: </b><span> يمتنع. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  إن أعمال الخير تنزل منزلة الصدقات في الأجر ولا سيما في حق من لا يقدر عليها.  </b> ', 
+      '<b>   لا بد من الشفقة على خلق الله وينهى عن المنكر ويأمر بالمعروف والشفقة إما بالمال أو غيره. </b> ', 
+      '<b>  تنبيه للمؤمن المعسر أن يعمل بيده وينفق على نفسه ويتصدق من ذلك.  </b> ', 
+      '<b>  على المؤمن إذا لم يقدر على باب من أبواب الخير فعليه أن ينتقل إلى باب آخر يقدر عليه فإن أبواب الخير كثيرة والطريق إلى مرضاة الله غير معدومة.  </b> ', 
+
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
 }

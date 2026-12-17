@@ -13,6 +13,8 @@ import { RYAD_BAB10_HADITHS } from './data/ryad-bab10-data';
 import { RYAD_BAB11_HADITHS } from './data/ryad-bab11-data';
 import { RYAD_BAB12_HADITHS } from './data/ryad-bab12-data';
 import { RYAD_BAB13_HADITHS } from './data/ryad-bab13-data';
+import { RYAD_BAB14_HADITHS } from './data/ryad-bab14-data';
+
 import { RYAD_BAB127_HADITHS } from './data/ryad-bab127-data'; 
 import { RYAD_BAB128_HADITHS } from './data/ryad-bab128-data';
 import { RYAD_BAB129_HADITHS } from './data/ryad-bab129-data';
@@ -127,6 +129,11 @@ export const HADITH_CATEGORIES: Record<string, { title: string; data: Record<str
     title: '١٣ - باب في بيان كثرة طرق الخير',
     data: RYAD_BAB13_HADITHS
   },
+  'ryad-bab-14': {
+    title: '١٤ - باب الاقتصاد في العبادة ',
+    data: RYAD_BAB14_HADITHS
+  },
+
   'ryad-bab-127': {
     title:  'باب مايقوله عند النوم والاضجاع والقعود' ,
     data: RYAD_BAB127_HADITHS
