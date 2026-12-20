@@ -14,6 +14,8 @@ import { RYAD_BAB11_HADITHS } from './data/ryad-bab11-data';
 import { RYAD_BAB12_HADITHS } from './data/ryad-bab12-data';
 import { RYAD_BAB13_HADITHS } from './data/ryad-bab13-data';
 import { RYAD_BAB14_HADITHS } from './data/ryad-bab14-data';
+import { RYAD_BAB15_HADITHS } from './data/ryad-bab15-data';
+
 
 import { RYAD_BAB127_HADITHS } from './data/ryad-bab127-data'; 
 import { RYAD_BAB128_HADITHS } from './data/ryad-bab128-data';
@@ -132,6 +134,10 @@ export const HADITH_CATEGORIES: Record<string, { title: string; data: Record<str
   'ryad-bab-14': {
     title: '١٤ - باب الاقتصاد في العبادة ',
     data: RYAD_BAB14_HADITHS
+  },
+  'ryad-bab-15': {
+    title: ' ١٥ - باب المحافظة ع الأعمال ',
+    data: RYAD_BAB15_HADITHS
   },
 
   'ryad-bab-127': {

@@ -268,9 +268,22 @@ hadithNamesList: string[] = [];
     'الحديث الثاني',
     'الحديث الثالث',
     'الحديث الرابع',
-
+    'الحديث الخامس',
+    'الحديث السادس',
+    'الحديث السابع',
+    'الحديث الثامن',
+    'الحديث التاسع',
+    'الحديث العاشر',
+    'الحديث الحادي عشر',
+  ];
+  ryadBab15List: string[] = [
+    'شرح آيات الباب ومقدمة',
+    'الحديث الأول',
+    'الحديث الثاني',
+    'الحديث الثالث',
   
   ];
+
   ryadBab127List: string[] = [
    'مقدمة كتاب آداب النوم',
     'الحديث الأول',
@@ -687,6 +700,10 @@ constructor(private router: Router,
         case 'ryad-bab-14':
         this.titleHeader =' ١٤ - باب الاقتصاد في العبادة ', 
         this.hadithNamesList = this.ryadBab14List;
+        break;
+        case 'ryad-bab-15':
+        this.titleHeader =' ١٥ - باب المحافظة ع الأعمال ', 
+        this.hadithNamesList = this.ryadBab15List;
         break;
         case 'ryad-bab-127':
         this.titleHeader = 'باب مايقوله عند النوم والاضجاع والقعود';
