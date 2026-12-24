@@ -281,6 +281,14 @@ hadithNamesList: string[] = [];
     'الحديث الأول',
     'الحديث الثاني',
     'الحديث الثالث',
+    'الحديث الرابع',
+  
+  ];
+  ryadBab16List: string[] = [
+    'شرح آيات الباب ومقدمة',
+    'الحديث الأول',
+    'الحديث الثاني',
+    'الحديث الثالث',
   
   ];
 
@@ -704,6 +712,10 @@ constructor(private router: Router,
         case 'ryad-bab-15':
         this.titleHeader =' ١٥ - باب المحافظة ع الأعمال ', 
         this.hadithNamesList = this.ryadBab15List;
+        break;
+        case 'ryad-bab-16':
+        this.titleHeader =' ١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+        this.hadithNamesList = this.ryadBab16List;
         break;
         case 'ryad-bab-127':
         this.titleHeader = 'باب مايقوله عند النوم والاضجاع والقعود';
