@@ -239,25 +239,116 @@ explanation: `
       correctAnswer: '  ',
     
      }] } 
-  },/*
-  '2': {
+  },
+  '6': {
     title: ' الحديث الخامس ', 
     name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
     hintText: ' الحديث الخامس ', 
     audioUrl: '',
-    imageUrls: [ '/images/ryad/bab16/hadith1-bab16.png'],
+    imageUrls: [ '/images/ryad/bab16/hadith5-bab16.png'],
 explanation: `
     <div class="explanation-content">
       <ul class="vocabulary-list"> 
-      <li><b> : </b><span>  </span></li>
-      <li><b> : </b><span> </span></li>
-
+      <li><b>  ​لتسوّن صفوفكم: </b><span> تسوية الصفوف واعتدال القائمين بها على سمت واحد. </span></li>
+      <li><b> ​ليخالفن الله بين وجوهكم: </b><span>تشويه الوجه بتحويل خلقه عن موضعه يجعله موضع القفا (يوقع بينكم العداوة والبغضاء واختلاف القلوب). </span></li>
+      <li><b> ​القداح: </b><span>السهم الذي كانوا يقسمون به. </span></li>
+      <li><b>عقلنا : </b><span>فهمنا. </span></li>
+      <li><b> ​بادياً: </b><span>خارجاً عن سمت الصف. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' نبذة عن الراوي ', 
+    box1Items: [
+      '<b class="nawawi-slut">  النعمان بن بشير - أمه عمرة بنت رواحة أخت عبد الله بن رواحة.  </b> ', 
+      '<b>  وُلد هو وعبد الله بن الزبير في /٢ هـ/ أول مولود للأنصار، كريماً، جواداً، شاعراً. قال: أُهدي لرسول عنب من الطائف.. فقال لي: «خذ هذا العنقود فأبلغه أمك». قال: فأكلته قبل أن أبلغه إياها، فلما كان بعد ليالٍ قال: «ما فعل العنقود؟ هل بلغت؟» قلت: لا. فسماني غُدراً. </b> ', 
+      '<b>   كان أميراً على الكوفة في عهد معاوية /٤٧ هـ/، ثم أميراً على حمص لمعاوية ثم يزيد، فلما مات يزيد أُخرج من حمص وقُتل. </b> ',     
+    ],
+    box2Title: ' فوائد الحديث', 
+    box2Items: [
+      '<b> الحث على تسوية الصفوف.  </b> ', 
+      '<b>  جواز الكلام بين الإقامة والدخول في الصلاة ومنعه بعض العلماء إلا إذا كان لمصلحة الصلاة كتعديل الصفوف. </b> ', 
+      '<b>  اهتمام الإسلام بتسوية الصفوف في الصلاة تعبير عملي عن وحدة الصف في الأمة ووحدة كلمتها وأهدافها وغاياتها. </b> ', 
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '7': {
+    title: ' الحديث السادس ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText: ' الحديث السادس ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith6-bab16.png'],
+explanation: ``,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  وجوب إطفاء النار قبل النوم، قيل للإرشاد وقيل للاستحباب. </b> ', 
+      '<b> اهتمام الإسلام بالسلامة العامة ومراعاة الإنسان للحيطة والحذر تحقيقاً للأمن.  </b> ', 
+      '<b>  هذا الإطفاء للمصابيح لا يشمل القناديل الآن في المساجد. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '8': {
+    title: ' الحديث السابع ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText: ' الحديث السابع ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith7-bab16.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> ​المثل: </b><span> النظير. </span></li>
+      <li><b> ​فقُه: </b><span> صار فقيهاً.</span></li>
+      <li><b> ​غيث: </b><span> مطر.</span></li>
+      <li><b> ​طائفة: </b><span> قطعة.</span></li>
+      <li><b> ​الكلأ: </b><span>النبات الذي يُرعى سواء كان رطباً أو يابساً. </span></li>
+      <li><b> ​العشب: </b><span>النبات الأخضر. </span></li>
+      <li><b> ​الطيب: </b><span> الأرض التي تصلح للنبات. </span></li>
+      <li><b> ​الأجادب: </b><span> الأرض التي لا تنبت.</span></li>
+      <li><b> ​قيعان: </b><span> الأرض المستوية التي لا نبات فيه.</span></li>
+      <li><b> ​فقه: </b><span>العلم بالشيء والفهم له، علم بالأحكام الشرعية. </span></li>
       </ul>
     </div>
   `,
     box1Title: ' فوائد الحديث', 
     box1Items: [
-      '<b>  </b> ', 
+      '<b>  ضرب الأمثال والتشبيه لكونها أبلغ في التقريب إلى الأفهام. </b> ', 
+      '<b>  العلم يحيي فكر الإنسان وروحه وقلبه كما يحيي الأرض بعد موتها. </b> ', 
+      '<b>  اختلاف طبائع الناس وتفاوتهم في تلقي العلوم وأدائها. </b> ', 
+      '<b>  فضل العلم والتعليم وشدة الحث عليهما وذم الإعراض عنهما. </b> ', 
 
     ],
     box2Title: '', 
@@ -281,6 +372,220 @@ explanation: `
     
      }] } 
   },
+  '9': {
+    title: ' الحديث الثامن ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText: ' الحديث الثامن ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith8-bab16.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> يذبهن: </b><span>يدفعهن ويمنعهن.  </span></li>
+      <li><b> الفراش: </b><span>  الذي يطير كالبعوض.</span></li>
+      <li><b> تفلتون: </b><span> التخلص من الشيء فجأة من غير تمكّن. </span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  حرص رسول الله بأمته لم يترك لهم خيراً إلا ودلهم عليه. </b> ', 
+      '<b>  الإنسان أحوج إلى النذير منه إلى البشير لأن جبلته مائلة إلى الحظ العاجل دون الحظ الآجل. </b> ', 
+      '<b>  جهل الناس حيث يأبون إلا مخالفة الدين وفي هذه المخالفة شقاؤهم ثم مصيرهم إلى النار. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '10': {
+    title: ' الحديث التاسع ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText: ' الحديث التاسع ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith9-bab16.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> لعق: </b><span>  لحس. </span></li>
+      <li><b> البركة: </b><span>الخير الكثير. </span></li>
+      <li><b>فليمط: </b><span>فلينحّ وليزل. </span></li>
+      <li><b> من أذى: </b><span> من غبار أو تراب.</span></li>
+      <li><b> الصحفة: </b><span> القصعة التي تشبع خمسة.</span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>  لعق الأصابع والصحفة للمحافظة على النعمة والتخلق بالتواضع. </b> ', 
+      '<b>  الإيمان بوجود الشياطين وأنهم يأكلون والتحذير منهم والتنبيه على ملازمتهم للإنسان في تصرفاته. </b> ', 
+      '<b>  المحافظة على عدم إهمال شيء من فضل الله كالمأكول أو المشروب وإن كان تافهاً في العرف. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '11': {
+    title: ' الحديث العاشر ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText: ' الحديث العاشر ',
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith10-bab16.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> ذات الشمال: </b><span>  جهة النار. </span></li>
+      <li><b> غرلاً: </b><span> غير مختونين.</span></li>
+      <li><b> العبد الصالح: </b><span> عيسى عليه السلام.</span></li>
+      <li><b> حفاة: </b><span> لا شيء في رجليه من خف ولا نعال.</span></li>
+      <li><b>أعقابهم: </b><span>  مؤخر القدم.</span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' فوائد الحديث', 
+    box1Items: [
+      '<b>   تعذيب العصاة الذين بدلوا وغيروا دين الله وهم قسمان: <br> ​أ- قسم مخلدون في النار. <br> ​ب- قسم عصوا فيُعذَّبون ثم تنالهم شفاعة رسول الله بعد ذلك، ويدخلون الجنة.</b> ', 
+      '<b>  لا تنفع النسبة إلى رسول الله إذا لم يصاحبها عمل والتمسك بسنته. </b> ', 
+    ],
+    box2Title: '', 
+    box2Items: [
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '12': {
+    title: ' الحديث الحادي عشر ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText: ' الحديث الحادي عشر ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith11-bab16.png'],
+explanation: `
+    <div class="explanation-content">
+      <ul class="vocabulary-list"> 
+      <li><b> ​الخذف: </b><span>رمي الحصى بالسبابة والإبهام.  </span></li>
+      <li><b> ​لا ينكأ: </b><span>  لا يجرح.</span></li>
+      <li><b> ​يفقأ: </b><span>  يقلع.</span></li>
+      </ul>
+    </div>
+  `,
+    box1Title: ' نبذة عن الراوي ', 
+    box1Items: [
+      '<b class="nawawi-slut">  عبد الله بن المغفل المزني - أبا سعيد - من أصحاب الشجرة. </b> ', 
+      '<b>  من البكّائين (ولا على الذين إذا ما أتوك لتحملهم قلت لا أجد ما أحملكم عليه تولوا...). </b> ', 
+      '<b>  سكن المدينة، تحول إلى البصرة وبنى فيها داراً وكان أحد العشرة الذين بعثهم عمر إلى البصرة يفقهون الناس. </b> ', 
+      '<b>  أول من أدخل من باب مدينة تُستَر لما فتحها المسلمون. </b> ', 
+      '<b>  توفي في البصرة سنة ٥٩ هـ وصلى عليه أبو برزة الأسلمي. </b> ', 
+    ],
+    box2Title: ' فوائد الحديث', 
+    box2Items: [
+       '<b>  النهي عن الخذف وأمثاله مما لا فائدة فيه، أما إن كان فيه فائدة في قتال عدو أو تحصيل طائر ← جائز. </b> ', 
+       '<b> هجران أهل البدع والفسوق وأصحاب المعاصي حتى يدعوها.  </b> ', 
+       '<b>   اهتمام الإسلام بالسلامة العامة ومنعه من الخذف لأضرار جسدية.</b> ', 
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
+  '13': {
+    title: ' الحديث الثاني عشر ', 
+    name:'١٦- باب الأمر بالمحافظة عَلَى السُّنَّة وآدابِها', 
+    hintText:  ' الحديث الثاني عشر ', 
+    audioUrl: '',
+    imageUrls: [ '/images/ryad/bab16/hadith12-bab16.png'],
+explanation: ``,
+    box1Title: ' نبذة عن الراوي ', 
+    box1Items: [
+      '<b class="nawawi-slut">   عابس بن ربيعة النخعي الكوفي </b> ', 
+       '<b> من التابعين المخضرمين  </b> ',
+       '<b>  سمع من عمر وعلي وعائشة وله أحاديث يسيرة. </b> ',
+    ],
+    box2Title:  ' فوائد الحديث', 
+    box2Items: [
+       '<b>  استحباب تقبيل الحجر الأسود في الطواف بعد استلامه. </b> ',
+       '<b>  الحث على الاقتداء برسول الله في تقبيل الحجر الأسود. </b> ',
+       '<b>  التسليم للشارع في أمور الدين وحسن الاتباع حتى ولو لم يعرف معناها. </b> ',
+       '<b> وجوب متابعة الرسول فيما شرعه لأمته.  </b> ',
+    ],
+    box3Title: ' ',
+    box3Items: [
+    ],
+    box4Title: '',
+    box4Items: [],
+    metaDescription:'',
+    metaKeywords:'',
+    quizQuestions: { 
+    hadith_title_prov: '', // العنوان الذي تطلبه الـ Interface
+    questions: [ // مصفوفة الأسئلة داخل خاصية questions
+    {
+      id: 1,
+      text: '',
+      options: [''],
+      correctAnswer: '  ',
+    
+     }] } 
+  },
 
-*/
+
 }
